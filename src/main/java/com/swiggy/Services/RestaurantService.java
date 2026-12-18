@@ -1,5 +1,7 @@
 package com.swiggy.Services;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -48,6 +50,11 @@ public class RestaurantService {
     public EntityRestaurant getRestaurantDetails(Long id) {
         return restaurantRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Restaurant not found: " + id));
+    }
+
+    @Transactional(readOnly = true)
+    public List<EntityRestaurant> getAllRestaurants() {
+        return restaurantRepository.findAll();
     }
 
     @Transactional

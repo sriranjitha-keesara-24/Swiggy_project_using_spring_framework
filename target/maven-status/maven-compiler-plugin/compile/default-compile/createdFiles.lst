@@ -5,12 +5,17 @@ com\swiggy\Repository\RestaurantRepository.class
 com\swiggy\Restaurant\RequestRestaurant.class
 com\swiggy\Services\UserService.class
 com\swiggy\UserAuthentication\UserEntityRegister.class
+com\swiggy\Repository\OrderRepository.class
 com\swiggy\Security\Jwt_security.class
 com\swiggy\Security\Security_filter.class
 com\swiggy\UserAuthentication\UserRegister.class
 com\swiggy\UserAuthentication\UserLogin.class
 com\swiggy\Repository\UserRepository.class
+com\swiggy\Services\OrderService.class
 com\swiggy\Services\RestaurantService.class
 com\swiggy\controllers\RestaurantController.class
+com\swiggy\Restaurant\EntityOrder.class
 com\swiggy\Restaurant\EntityRestaurant.class
+com\swiggy\Restaurant\RequestOrder.class
 com\swiggy\controllers\UserController.class
+com\swiggy\controllers\OrderController.class

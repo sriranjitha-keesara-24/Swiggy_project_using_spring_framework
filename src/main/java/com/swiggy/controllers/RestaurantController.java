@@ -1,5 +1,7 @@
 package com.swiggy.controllers;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -28,6 +30,11 @@ public class RestaurantController {
     @GetMapping("/{id}")
     public EntityRestaurant getRestaurantDetails(@PathVariable Long id) {
         return restaurantService.getRestaurantDetails(id);
+    }
+
+    @GetMapping("/all")
+    public List<EntityRestaurant> getAllRestaurants() {
+        return restaurantService.getAllRestaurants();
     }
 
     @PutMapping("/{id}")
